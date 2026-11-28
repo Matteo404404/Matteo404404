@@ -5,9 +5,9 @@
 
 # Matteo Melis
 
-Data science student at TU Eindhoven and data scientist at [TS Housing](https://github.com/TSHousing).
+Data science student at TU Eindhoven, data scientist at [TS Housing](https://github.com/TSHousing).
 
-I build tools I use myself, and small research projects in quantitative finance, reinforcement learning and network analysis. Results are written up as they came out, including the ones where the fancier model did not win.
+Below are tools I use myself and a few research projects, each with what actually came out.
 
 <sub>Pictured: political users on Reddit, coloured by community, from <a href="https://github.com/Matteo404404/reddit-polarization-lab">reddit-polarization-lab</a>.</sub>
 
