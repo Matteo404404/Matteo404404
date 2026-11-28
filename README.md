@@ -17,9 +17,9 @@ Below are tools I use myself and a few research projects, each with what actuall
 
 - [marea](https://github.com/Matteo404404/marea). Desktop app for learning a language by assimilation: one short dialogue a day, heard and repeated aloud. Written in Rust.
 - [diamond-eq](https://github.com/Matteo404404/diamond-eq). Equalizes headphones and IEMs to the PEQdB Diamond target, system-wide on PipeWire and on Android, from about 24,500 measured models.
-- [eu-parl-observatory](https://github.com/Matteo404404/eu-parl-observatory). Searchable archive of EU Parliament lobbying and MEP declaration data, covering 18,144 register organisations, 747 MEPs and 10,803 conflict declarations. [Live site](https://matteo404404.github.io/eu-parl-observatory/).
+- [eu-parl-observatory](https://github.com/Matteo404404/eu-parl-observatory). Searchable archive of EU Parliament lobbying and MEP declaration data: 18,144 register organisations, 747 MEPs, 10,803 conflict declarations, the declared interests of 738 MEPs, 651 legislative files and ten topic trackers. [Live site](https://matteo404404.github.io/eu-parl-observatory/).
 - [transparent-scrape](https://github.com/Matteo404404/transparent-scrape). The Python toolkit and CLI that collects the observatory's data.
-- [ai-pertrophy](https://github.com/Matteo404404/ai-pertrophy). PyQt6 training log with a fitness-fatigue forecast per exercise.
+- [ai-pertrophy](https://github.com/Matteo404404/ai-pertrophy). Local-first Android tracker for strength training, cardio, food, sleep and bodyweight, reading and writing Health Connect.
 
 ## Research projects
 
