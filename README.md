@@ -5,7 +5,7 @@
 
 # Matteo Melis
 
-Data science student at TU Eindhoven and data scientist at [TS Homesharing](https://github.com/TSHomesharing).
+Data science student at TU Eindhoven and data scientist at [TS Housing](https://github.com/TSHousing).
 
 I build tools I use myself, and small research projects in quantitative finance, reinforcement learning and network analysis. Results are written up as they came out, including the ones where the fancier model did not win.
 
@@ -25,8 +25,8 @@ I build tools I use myself, and small research projects in quantitative finance,
 
 | Project | Question | What came out |
 |---|---|---|
-| [optiver-volatility-gnn](https://github.com/Matteo404404/optiver-volatility-gnn) | Does a graph model of stock correlations help predict realized volatility? | RMSPE 0.279 for LightGBM, 0.294 for GraphSAGE, 0.269 for a blend of the two |
-| [reddit-polarization-lab](https://github.com/Matteo404404/reddit-polarization-lab) | How separated are the two political sides in Reddit interactions? | Assortativity 0.76; 88% of interactions stay within one side |
-| [econlab-causal-macro-rl](https://github.com/Matteo404404/econlab-causal-macro-rl) | Can a learning central bank beat a Taylor rule in a simulated economy? | SAC reaches a mean episode reward of -15.2 against -20.9 for the rule, from one training seed |
-| [smart-hvac-rl-lab](https://github.com/Matteo404404/smart-hvac-rl-lab) | Does RL heating control beat a PID controller? | SAC matches PID on cold days and both beat a thermostat; the policy does not transfer to mild days |
-| [deep-rl-market-maker-lob](https://github.com/Matteo404404/deep-rl-market-maker-lob) | Does a DQN market maker beat Avellaneda-Stoikov quotes? | Not over 50 seeded episodes: no policy is clearly better |
+| [optiver‑volatility‑gnn](https://github.com/Matteo404404/optiver-volatility-gnn) | Does a graph model of stock correlations help predict realized volatility? | RMSPE 0.279 for LightGBM, 0.294 for GraphSAGE, 0.269 for a blend of the two |
+| [reddit‑polarization‑lab](https://github.com/Matteo404404/reddit-polarization-lab) | How separated are the two political sides in Reddit interactions? | Assortativity 0.76; 88% of interactions stay within one side |
+| [econlab‑causal‑macro‑rl](https://github.com/Matteo404404/econlab-causal-macro-rl) | Can a learning central bank beat a Taylor rule in a simulated economy? | SAC reaches a mean episode reward of -15.2 against -20.9 for the rule, from one training seed |
+| [smart‑hvac‑rl‑lab](https://github.com/Matteo404404/smart-hvac-rl-lab) | Does RL heating control beat a PID controller? | SAC matches PID on cold days and both beat a thermostat; the policy does not transfer to mild days |
+| [deep‑rl‑market‑maker‑lob](https://github.com/Matteo404404/deep-rl-market-maker-lob) | Does a DQN market maker beat Avellaneda-Stoikov quotes? | Not over 50 seeded episodes: no policy is clearly better |
