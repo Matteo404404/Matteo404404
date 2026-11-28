@@ -30,3 +30,11 @@ Below are tools I use myself and a few research projects, each with what actuall
 | [econlab‑causal‑macro‑rl](https://github.com/Matteo404404/econlab-causal-macro-rl) | Can a learning central bank beat a Taylor rule in a simulated economy? | SAC reaches a mean episode reward of -15.2 against -20.9 for the rule, from one training seed. |
 | [smart‑hvac‑rl‑lab](https://github.com/Matteo404404/smart-hvac-rl-lab) | Does RL heating control beat a PID controller? | SAC matches PID on cold days and both beat a thermostat; the policy does not transfer to mild days. |
 | [deep‑rl‑market‑maker‑lob](https://github.com/Matteo404404/deep-rl-market-maker-lob) | Does a DQN market maker beat Avellaneda-Stoikov quotes? | Not over 50 seeded episodes: no policy is clearly better. |
+
+## At TU/e
+
+Group projects from my degree.
+
+- **Cropland mapping in South Sudan** (Capstone with Zero Hunger Lab, Sep to Oct 2026). We estimated cropland area in Aweil and Bor South from 450 hand-labelled sample points and compared it with public land-cover maps: about 3.8% of Aweil is cropland, more than any of the public maps show.
+- **Crime forecasting for fair police allocation** (Challenge-based learning, Apr to Jun 2026). We forecast harm-weighted crime per neighbourhood in England and Wales with XGBoost on police.uk data, summed it to 41 police forces, and computed an alpha-fair allocation of officers, shown on a dashboard map.
+- **Chest X-ray classification** (Advanced Data Challenge, Feb to Apr 2026). A custom CNN for chest X-ray diagnosis, with contrast preprocessing, class-weighted loss, per-disease decision thresholds and temperature scaling, studying the trade-off between accuracy and clinical safety.
