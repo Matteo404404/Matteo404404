@@ -35,6 +35,7 @@ Below are tools I use myself and a few research projects, each with what actuall
 
 Group projects from my degree.
 
+- **[Alliance networks and innovation in cars and batteries](https://github.com/Matteo404404/auto-alliance-networks)** (Business Insights and Networks, Nov to Dec 2026). We built the 2016-2021 alliance network of 644 car, car-parts and battery firms and tested whether their position in it predicts their granted US patents the next year: it does not, once earlier patents are counted.
 - **[Cropland mapping in South Sudan](https://github.com/Matteo404404/cropland-flood-trigger)** (Capstone with Zero Hunger Lab, Sep to Oct 2026). We estimated cropland area in Aweil and Bor South from 450 hand-labelled sample points and compared it with public land-cover maps: about 3.8% of Aweil is cropland, more than any of the public maps show.
 - **[Crime forecasting for fair police allocation](https://github.com/Matteo404404/CBL020_group29)** (Challenge-based learning, Apr to Jun 2026). We forecast harm-weighted crime per neighbourhood in England and Wales with XGBoost on police.uk data, summed it to 41 police forces, and computed an alpha-fair allocation of officers, shown on a dashboard map.
 - **[Chest X-ray classification](https://github.com/Matteo404404/JBG040-Group13)** (Advanced Data Challenge, Feb to Apr 2026). A custom CNN for chest X-ray diagnosis, with contrast preprocessing, class-weighted loss, per-disease decision thresholds and temperature scaling, studying the trade-off between accuracy and clinical safety.
